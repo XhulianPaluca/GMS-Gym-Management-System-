@@ -1,0 +1,5 @@
+4
+1|trainer1|John Doe|Yoga|555-0101
+2|trainer2|Jane Smith|CrossFit|555-0102
+3|trainer1|Mariglen Pjetri|Running|069-943
+4|trainer2|Erjon Gjergji|Gymnastic|069-472

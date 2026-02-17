@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\xhuli\Downloads\files\gym_management.h(122,68): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '../../../Downloads/files/main.cpp')
+  
+  GymManagementSystem.vcxproj -> C:\Users\xhuli\Desktop\GymManagementSystem\x64\Debug\GymManagementSystem.exe

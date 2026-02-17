@@ -1,0 +1,5 @@
+4
+1|Morning Yoga|1|John Doe|Monday|08:00|09:00|20
+2|CrossFit Basics|2|Jane Smith|Wednesday|18:00|19:00|15
+3|Morning Running|1|John Doe|Monday|08:00|09:00|20
+4|Gymnastic Basics|2|Jane Smith|Wednesday|18:00|19:00|15

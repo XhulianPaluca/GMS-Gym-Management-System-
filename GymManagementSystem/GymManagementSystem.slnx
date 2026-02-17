@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GymManagementSystem/GymManagementSystem.vcxproj" Id="d804c8f0-5d0d-4674-a938-cd9b5c658949" />
+</Solution>

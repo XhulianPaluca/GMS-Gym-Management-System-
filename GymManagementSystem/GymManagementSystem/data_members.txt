@@ -1,0 +1,5 @@
+4
+1|member1|Alice Johnson|alice@email.com|555-0201|Monthly|2025-01-01|2025-12-31
+2|member2|Bob Williams|bob@email.com|555-0202|Annual|2025-01-15|2026-01-15
+3|member1|Xhulian Paluca|xhulian@email.com|069-543|Monthly|2026-01-01|2026-02-01
+4|member2|Klaudio Sulaj|klaudio@email.com|069-143|Annual|2026-01-15|2027-01-15
